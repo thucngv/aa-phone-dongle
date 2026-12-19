@@ -39,12 +39,12 @@ Chỉ cài AA Phone Dongle **trên điện thoại cũ**. Ứng dụng không th
 
 | Thành phần | Yêu cầu |
 | --- | --- |
-| **Điện thoại làm dongle** | Android 11 trở lên, Bluetooth, hỗ trợ phát hotspot Wi-Fi nội bộ, hỗ trợ USB accessory |
+| **Điện thoại làm dongle** | Android 8.0 trở lên (khuyến nghị Android 11+), Bluetooth, hỗ trợ phát hotspot Wi-Fi nội bộ, hỗ trợ USB accessory |
 | **Điện thoại chính** | Hỗ trợ Android Auto không dây, đã thiết lập Android Auto |
 | **Màn hình ô tô** | Android Auto có dây hoạt động, kết nối qua cổng USB dữ liệu |
 | **Cáp USB** | Cáp hỗ trợ **truyền dữ liệu** (không phải loại chỉ sạc) |
 
-> Android 11 là phiên bản cài tối thiểu, không phải là bảo đảm tương thích. Đã thử nghiệm: điện thoại dongle Xiaomi *sapphire* với điện thoại chính Pixel 8a. Đây không phải chứng nhận tương thích rộng rãi.
+> Phiên bản cài tối thiểu là **Android 8.0** (API 26), nhưng **khuyến nghị Android 11+**: trên Android 8–10 không có tính năng tự reset USB giữa các phiên (ADB nhúng / gỡ lỗi không dây), nên bạn phải cắm lại USB thủ công. Đã thử nghiệm: điện thoại dongle **Pixel 2 (Android 11)** — ổn định nhất — và **LG V20 (Android 9)** chạy được nhưng **kém ổn định hơn**, với điện thoại chính Pixel 8a. Đây không phải chứng nhận tương thích rộng rãi.
 
 ## Thiết lập lần đầu
 

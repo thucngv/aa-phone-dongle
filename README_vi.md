@@ -1,114 +1,193 @@
 # AA Phone Dongle
 
-[English](README.md)
+[🇬🇧 English](README.md) · 🇻🇳 **Tiếng Việt** · [🇨🇳 简体中文](README_zh.md)
 
-Biến điện thoại Android dự phòng thành dongle Android Auto không dây cho màn hình ô tô hỗ trợ Android Auto có dây.
+Biến một chiếc điện thoại Android cũ thành **dongle Android Auto không dây** cho bất kỳ màn hình (head unit) ô tô nào vốn đã hỗ trợ Android Auto có dây.
 
-Ứng dụng đang trong giai đoạn thử nghiệm; khả năng tương thích và tự kết nối lại phụ thuộc vào điện thoại và headunit.
+> ⚠️ Ứng dụng đang trong giai đoạn thử nghiệm. Khả năng tương thích và tự động kết nối lại phụ thuộc nhiều vào cặp điện thoại và màn hình cụ thể của bạn.
 
-## Ứng dụng hoạt động như thế nào?
+## Cách hoạt động
 
 ```text
-Điện thoại Android chính       Điện thoại Android dự phòng       Headunit ô tô
-Android Auto            <-->   AA Phone Dongle            <-->   Android Auto có dây
-                      Bluetooth + Wi-Fi                    USB
+Điện thoại chính               Điện thoại cũ                   Màn hình ô tô
+Android Auto          <-->    AA Phone Dongle          <-->    Android Auto có dây
+                    Bluetooth + Wi-Fi                   USB
 ```
 
-Điện thoại dự phòng được cắm vào cổng USB dữ liệu của ô tô. Điện thoại chính kết nối không dây với máy dự phòng và chạy Android Auto, bao gồm bản đồ, nhạc và các ứng dụng được hỗ trợ.
+1. **Điện thoại cũ** luôn cắm vào cổng USB dữ liệu của xe và chạy AA Phone Dongle.
+2. **Điện thoại chính** kết nối không dây tới nó và chạy phiên Android Auto thật — dẫn đường, nhạc và các ứng dụng được hỗ trợ.
+3. **Bluetooth** thiết lập kết nối và tự động trao đổi thông tin hotspot Wi-Fi; **Wi-Fi** truyền luồng Android Auto; dongle chuyển tiếp luồng đó qua **USB** tới màn hình ô tô.
 
-Bluetooth thiết lập kết nối không dây và trao đổi thông tin hotspot. Wi-Fi truyền dữ liệu Android Auto; máy dongle chuyển tiếp dữ liệu qua USB tới headunit.
-
-Chỉ cài AA Phone Dongle trên **điện thoại dự phòng**. Ứng dụng không bổ sung Android Auto cho headunit vốn không hỗ trợ và không hỗ trợ Apple CarPlay.
+Chỉ cài AA Phone Dongle **trên điện thoại cũ**. Ứng dụng không thể thêm Android Auto cho màn hình vốn không hỗ trợ Android Auto có dây, và không hỗ trợ Apple CarPlay.
 
 ## Tính năng
 
-- Dùng điện thoại Android dự phòng làm cầu nối Android Auto không dây.
-- Ghép đôi Bluetooth và tự động trao đổi thông tin kết nối Wi-Fi.
-- Hiển thị tên điện thoại đang kết nối khi lấy được thông tin và trạng thái truyền dữ liệu gần nhất.
-- Hiển thị SSID hotspot hiện tại, không hiện mật khẩu hoặc mã QR.
-- Tùy chọn tự khởi động khi cắm USB.
-- Nút **Dừng dongle** để kết thúc phiên.
-- Giao diện tiếng Anh và tiếng Việt, hiển thị phiên bản ứng dụng cạnh tiêu đề chính.
+- Cầu nối Android Auto không dây dựng từ một điện thoại Android cũ.
+- Tự động ghép đôi Bluetooth và trao đổi thông tin đăng nhập Wi-Fi.
+- Trạng thái kết nối trực tiếp: tên điện thoại đang kết nối (khi có) và hoạt động truyền dữ liệu gần đây.
+- Hiển thị tên hotspot (SSID) hiện tại (không cần mật khẩu hay mã QR — thông tin được truyền qua Bluetooth).
+- Tùy chọn **tự khởi động khi cắm USB**.
+- Một chạm **Dừng dongle** / **Bật dongle**.
+- **Tinh chỉnh hình ảnh** (fps, chu kỳ keyframe, độ phân giải tối đa) kèm đồng hồ đo độ trễ codec trực tiếp.
+- **Tinh chỉnh âm thanh** cho nhạc — EQ bass/treble và nén tăng độ to, không tốn thêm băng thông.
+- **Overlay bong bóng tốc độ** lấy dữ liệu từ HUD (VietMap hoặc GOFA), kèm cảnh báo bíp khi vượt tốc độ.
+- **Chạy mọi app Android Auto đang phát triển** — hiển thị mọi app viết cho Android Auto, kể cả app đang phát triển, mà không cần đưa lên Google Play hay Internal Testing.
+- **Giả lập xe luôn đỗ** để dùng app khi xe đang chạy (tắt một tính năng an toàn).
+- Giao diện tiếng Anh, tiếng Việt và tiếng Trung giản thể, hiển thị phiên bản ứng dụng ở tiêu đề.
 
-## Cần chuẩn bị
+## Yêu cầu
 
 | Thành phần | Yêu cầu |
 | --- | --- |
-| Máy dongle | Android 11 trở lên, có Bluetooth, hỗ trợ hotspot Wi-Fi nội bộ và USB accessory |
-| Điện thoại chính | Hỗ trợ Android Auto không dây, đã hoàn thành thiết lập Android Auto |
-| Headunit ô tô | Android Auto có dây hoạt động và có cổng USB dữ liệu tương ứng |
-| Cáp USB | Cáp hỗ trợ truyền dữ liệu |
+| **Điện thoại làm dongle** | Android 11 trở lên, Bluetooth, hỗ trợ phát hotspot Wi-Fi nội bộ, hỗ trợ USB accessory |
+| **Điện thoại chính** | Hỗ trợ Android Auto không dây, đã thiết lập Android Auto |
+| **Màn hình ô tô** | Android Auto có dây hoạt động, kết nối qua cổng USB dữ liệu |
+| **Cáp USB** | Cáp hỗ trợ **truyền dữ liệu** (không phải loại chỉ sạc) |
 
-Android 11 là phiên bản tối thiểu để cài ứng dụng, không phải cam kết tương thích. Việc thử nghiệm hiện có bao gồm máy dongle Xiaomi sapphire và điện thoại chính Pixel 8a; chưa được kiểm chứng rộng trên nhiều bộ thiết bị.
+> Android 11 là phiên bản cài tối thiểu, không phải là bảo đảm tương thích. Đã thử nghiệm: điện thoại dongle Xiaomi *sapphire* với điện thoại chính Pixel 8a. Đây không phải chứng nhận tương thích rộng rãi.
 
 ## Thiết lập lần đầu
 
 ### 1. Chuẩn bị hai điện thoại
 
-1. Cài APK AA Phone Dongle lên **điện thoại dự phòng**.
-2. Trên **điện thoại chính**, hoàn thành thiết lập Android Auto và bật Android Auto không dây nếu máy có tùy chọn này.
-3. Bật Bluetooth và Wi-Fi trên cả hai máy.
-4. Giữ dữ liệu di động trên điện thoại chính để dùng bản đồ và nhạc trực tuyến. Dongle tạo hotspot nội bộ, không cung cấp kết nối internet.
+1. Cài APK AA Phone Dongle lên **điện thoại cũ**.
+2. Trên **điện thoại chính**, hoàn tất thiết lập Android Auto và bật Android Auto không dây nếu có tùy chọn này.
+3. Bật Bluetooth và Wi-Fi trên cả hai điện thoại.
+4. Giữ dữ liệu di động khả dụng trên **điện thoại chính** cho dẫn đường và nhạc trực tuyến — hotspot của dongle chỉ là mạng nội bộ, không có internet.
 
-**Nên tắt/vô hiệu hóa Android Auto (Gearhead) trên máy làm dongle nếu hệ thống cho phép**, để tránh xung đột. Vào Cài đặt Android → Ứng dụng → Android Auto → **Tắt/Vô hiệu hóa**. Tên mục và khả năng tắt tùy thiết bị. Chỉ đóng màn hình ứng dụng không đồng nghĩa với vô hiệu hóa.
+**Trên điện thoại chính, giữ Android Auto bật** — máy này chạy phiên chiếu.
 
-**Giữ Android Auto hoạt động trên điện thoại chính.** Đây là máy chạy phiên Android Auto.
+### 2. Bật gỡ lỗi không dây (ADB) trên điện thoại dongle — khuyến nghị
 
-### 2. Cấp quyền
+Dongle ghép đôi với dịch vụ gỡ lỗi không dây của **chính điện thoại** để chạy một vài thao tác đặc quyền dưới quyền shell: **reset USB của màn hình giữa các phiên** (để Android Auto khởi động lại sạch sẽ) và **tắt Android Auto của chính điện thoại dongle**. Không cần Shizuku, không cần root.
 
-1. Mở AA Phone Dongle và **Hướng dẫn thiết lập**.
-2. Nhấn **Cấp quyền**, sau đó cho phép các quyền được yêu cầu. Tùy phiên bản Android, ứng dụng cần quyền thiết bị ở gần, Bluetooth, Wi-Fi/vị trí và thông báo.
-3. Cho phép ứng dụng chạy nền nếu cài đặt pin trên điện thoại đang hạn chế.
+Đây là **khuyến nghị nhưng không bắt buộc**. Nếu bỏ qua, hãy tắt tùy chọn ADB trong ứng dụng (khi đó nó chạy ở chế độ "không ADB") và tự cắm lại USB / khởi động lại màn hình giữa các phiên. Khi có ADB, các bước này diễn ra tự động.
 
-### 3. Kết nối Bluetooth giữa hai điện thoại trước — bắt buộc
+Ghép đôi ngay từ chính điện thoại:
 
-**Phải ghép đôi và kết nối Bluetooth giữa điện thoại chính với máy dongle trước khi tiếp tục. Chỉ bật Bluetooth là chưa đủ; ghép đôi điện thoại với ô tô cũng không thay thế bước này.**
+1. Trên điện thoại dongle, bật **Tùy chọn nhà phát triển** (Cài đặt → Giới thiệu điện thoại → nhấn **Số hiệu bản dựng (Build number)** 7 lần).
+2. Kết nối điện thoại dongle vào **Wi-Fi** — gỡ lỗi không dây cần có kết nối Wi-Fi đang hoạt động mới bật được.
+3. Cài đặt → Hệ thống → Tùy chọn nhà phát triển → bật **Gỡ lỗi không dây (Wireless debugging)**.
+4. Trong **Hướng dẫn thiết lập** của AA Phone Dongle, tại bước **ADB (gỡ lỗi không dây)**, nhấn **Ghép đôi (Pair)**. Ứng dụng hiện thông báo *"Pair ADB for the dongle"* kèm ô nhập mã.
+5. Quay lại **Gỡ lỗi không dây**, chọn **Ghép nối thiết bị bằng mã ghép nối (Pair device with pairing code)**. Android hiện một **mã 6 chữ số**.
+6. Nhập mã đó vào thông báo của dongle. Khi báo **Đã ghép đôi (Paired)**, ứng dụng tự kết nối ADB.
+7. Nếu sau đó bước này báo *"Đã ghép nhưng chưa kết nối"*, hãy đảm bảo Wi-Fi đang bật và **Gỡ lỗi không dây** đang bật, rồi nhấn **Kết nối lại (Reconnect)** (hoặc **Connect ADB** ở màn hình chính).
 
-1. Bật Bluetooth trên cả hai điện thoại. Trên máy dongle, nhấn **Ghép đôi Bluetooth** ở màn hình chính của ứng dụng và chấp nhận yêu cầu cho phép hiển thị.
-2. Trên **điện thoại chính**, mở cài đặt Bluetooth của Android, tìm thiết bị và chọn **tên Bluetooth của máy dongle**.
-3. Xác nhận mã ghép đôi trên cả hai máy. Nếu đã ghép đôi từ trước, chọn máy dongle trong danh sách thiết bị Bluetooth đã lưu trên điện thoại chính để kết nối lại.
-4. Hoàn tất kết nối Bluetooth giữa hai điện thoại rồi mới chuyển sang bước kết nối với ô tô bên dưới.
-5. Quay lại hướng dẫn thiết lập, chọn có bật **Tự động chạy khi cắm USB** hay không, rồi nhấn **Hoàn tất và bật dongle**.
+> **Cách khác — ghép đôi từ máy tính:** bật USB debugging, cắm điện thoại dongle vào máy tính và chạy lệnh `adb` mà ứng dụng hiển thị dưới bước ADB. Chỉ cần ghép đôi một lần; sau đó ứng dụng tự kết nối lại qua Wi-Fi.
 
-### 4. Kết nối với ô tô
+Khi ADB đã kết nối, ứng dụng có thể tự tắt Android Auto của chính điện thoại dongle (bước **Android Auto off** cho một nút bấm một chạm). Không có ADB thì tự tắt thủ công: Cài đặt Android → Ứng dụng → Android Auto → **Tắt (Disable)** (tên menu thay đổi theo máy; chỉ đóng ứng dụng không tắt được nó).
 
-1. Dùng cáp dữ liệu nối máy dongle vào **cổng USB Android Auto có dây** của headunit.
-2. Nếu Android hỏi ứng dụng cần mở hoặc quyền truy cập USB accessory, chọn AA Phone Dongle và cho phép truy cập.
+### 3. Cấp quyền
+
+1. Mở AA Phone Dongle và vào **Hướng dẫn thiết lập**.
+2. Nhấn **Cấp quyền** và cho phép từng yêu cầu (thiết bị ở gần, Bluetooth, Wi-Fi/vị trí, thông báo — bộ quyền cụ thể tùy phiên bản Android).
+3. Cho phép chạy nền nếu cài đặt pin của máy hạn chế ứng dụng.
+
+### 4. Kết nối hai điện thoại qua Bluetooth — làm trước, bắt buộc
+
+> **Điện thoại chính phải được ghép đôi *và đang kết nối* với điện thoại dongle qua Bluetooth trước khi tiếp tục.** Chỉ bật Bluetooth là chưa đủ, và việc ghép đôi với xe **không** thay thế bước này.
+
+1. Trên điện thoại dongle, nhấn **Ghép đôi Bluetooth** ở màn hình chính và chấp nhận yêu cầu hiển thị.
+2. Trên **điện thoại chính**, mở cài đặt Bluetooth, tìm thiết bị, chọn **tên Bluetooth của điện thoại dongle**.
+3. Xác nhận mã ghép đôi trên cả hai máy. Nếu đã ghép đôi rồi, chỉ cần chọn điện thoại dongle trong danh sách đã lưu để kết nối lại.
+4. Đảm bảo hai điện thoại đã thực sự **kết nối** trước khi chuyển sang kết nối với xe.
+5. Quay lại hướng dẫn thiết lập, chọn có bật **Tự khởi động khi cắm USB** hay không, rồi nhấn **Hoàn tất và bật dongle**.
+
+### 5. Kết nối với xe
+
+1. Cắm điện thoại dongle vào **cổng USB Android Auto có dây** của màn hình bằng cáp dữ liệu.
+2. Nếu Android hỏi mở ứng dụng nào hoặc xin quyền truy cập USB accessory, chọn AA Phone Dongle và cho phép.
 3. Nếu dongle đang dừng, nhấn **Bật dongle**.
-4. Chấp nhận các yêu cầu thiết lập Android Auto trên điện thoại chính hoặc headunit nếu có.
-5. Chờ Android Auto xuất hiện trên headunit. Ứng dụng hiển thị **Đang kết nối đến [tên điện thoại]** khi có tên thiết bị và **Đang truyền dữ liệu** khi có dữ liệu đi qua.
+4. Chấp nhận các thông báo thiết lập Android Auto trên điện thoại chính hoặc màn hình.
+5. Chờ Android Auto hiện trên màn hình. Ứng dụng hiển thị **Đang kết nối tới [tên điện thoại]** khi biết tên, và **Đang truyền dữ liệu** khi có lưu lượng.
 
-Thông thường không cần tự chọn mạng hotspot: thông tin kết nối được trao đổi qua Bluetooth. Android quyết định SSID, mật khẩu và băng tần; SSID có thể thay đổi giữa các phiên.
+Bình thường bạn không cần tự vào hotspot — thông tin được trao đổi qua Bluetooth. Android tự chọn SSID, mật khẩu và băng tần, và SSID có thể đổi giữa các phiên.
 
-## Sử dụng hằng ngày
+## Dùng hằng ngày
 
-- Khi bật tự khởi động theo USB, cắm máy dongle vào ô tô và giữ Bluetooth/Wi-Fi trên điện thoại chính hoạt động. Các quyền và khả năng chạy nền vẫn phải được duy trì.
-- Nhấn **Dừng dongle** để kết thúc phiên, sau đó **Bật dongle** để chạy lại.
-- Nếu headunit không kết nối lại hoặc ứng dụng yêu cầu kết nối lại USB, hãy rút rồi cắm lại cáp. Ứng dụng không thể ép đặt lại USB ở mức phần cứng.
-- **Đang truyền dữ liệu** phản ánh dữ liệu vừa được chuyển tiếp; riêng trạng thái này chưa xác nhận headunit đang hiển thị phiên chiếu bình thường.
+- Khi bật tự khởi động theo USB, chỉ cần cắm dongle vào xe và giữ Bluetooth/Wi-Fi bật trên điện thoại chính. Quyền và việc chạy nền vẫn phải khả dụng.
+- Nhấn **Dừng dongle** để kết thúc phiên, rồi **Bật dongle** để chạy lại.
+- Nếu màn hình không kết nối lại hoặc ứng dụng yêu cầu cắm lại USB, hãy rút và cắm lại cáp — ứng dụng không thể ép reset USB vật lý.
+- **Đang truyền dữ liệu** nghĩa là có lưu lượng relay gần đây; nó không tự nó khẳng định màn hình đang hiển thị đúng.
+
+## Hotspot thủ công (tùy chọn, cho 5 GHz / tên cố định)
+
+Bình thường dongle tự bật hotspot, nhưng trên Android hotspot đó thường là **2.4 GHz** và SSID có thể đổi giữa các phiên. Để video mượt hơn, bạn có thể tự phát **hotspot 5 GHz** của mình. Bật **Hotspot thủ công** trong thẻ **"Kết nối"**:
+
+1. Nhấn **SSID / mật khẩu hotspot** và nhập tên (SSID) cùng mật khẩu **ít nhất 8 ký tự**, rồi lưu.
+2. Mở **Cài đặt → Điểm phát sóng (Hotspot)** của điện thoại và bật nó với **đúng tên và mật khẩu đó**. Chọn **băng tần 5 GHz** ở đó nếu máy bạn có.
+3. Cài đặt áp dụng ở **phiên kế tiếp** — dongle chờ hotspot thủ công của bạn và kết nối điện thoại chính vào đó.
+
+Tắt **Hotspot thủ công** để quay lại hotspot tự động.
+
+> Vì sao cần thủ công: trên một số phiên bản Android, ứng dụng không thể tự bật hotspot với SSID tùy chọn hay ép 5 GHz, nên bạn tự tạo hotspot và dongle sẽ dùng nó.
+
+## Tinh chỉnh hình ảnh & âm thanh
+
+### Cài đặt hình ảnh
+
+Mở mục **Cài đặt hình ảnh**. Thay đổi áp dụng ở **phiên kết nối kế tiếp**.
+
+- **Khung hình/giây (fps)** — 30 (mặc định) hoặc 60. 60 mượt hơn nhưng nặng hơn nhiều; chỉ chọn trên điện thoại dongle mạnh.
+- **Chu kỳ keyframe** — 1 / 2 (mặc định) / 4 giây. Ngắn thì phục hồi lỗi nhanh hơn; dài thì nét hơn.
+- **Độ phân giải tối đa** — Tự động (theo màn hình) / 720p / 1080p. Hạ xuống để nhẹ tải trên máy yếu.
+- **Độ trễ codec** — đồng hồ đo p50/p95 chỉ đọc, trực tiếp. p95 dưới ~33 ms nghĩa là máy theo kịp 30 fps. Chỉ hiện khi đang chạy phiên.
+
+### Cài đặt âm thanh
+
+Mở mục **Cài đặt âm thanh**. Phần này chỉ ảnh hưởng **nhạc/đa phương tiện** (giọng nói và âm hệ thống giữ nguyên) và không tốn thêm băng thông. Thay đổi áp dụng ngay.
+
+- **Bass / Treble** — tăng giảm dải, −12…+12 dB. Tăng quá nhiều có thể méo tiếng; nên giữ vừa phải.
+- **Tăng độ to (nén)** — Tắt / Thấp / Trung bình / Cao. Nén dải động để tăng độ to cảm nhận kèm bảo vệ chống méo. Mức cao hơn = to và đầy hơn nhưng "phập phồng" nhiều hơn.
+
+## Overlay bong bóng tốc độ (HUD)
+
+Dongle tích hợp HUD của **GOFA** và **VietMap**: vẽ bong bóng tốc độ lên màn hình chiếu, hiển thị tốc độ hiện tại, giới hạn tốc độ và cảnh báo camera, kèm tùy chọn bíp khi vượt giới hạn. Thiết lập trong mục **"Cài đặt overlay"**.
+
+![Bong bóng tốc độ hiển thị đè lên video chiếu, hiện giới hạn tốc độ và tốc độ hiện tại](screenshots/speed-bubble.webp)
+
+## Chạy app đang phát triển
+
+Hiển thị **mọi app viết cho Android Auto, kể cả app đang phát triển** — không cần đưa lên Google Play hay Internal Testing trước. Tiện để thử app Android Auto của chính bạn trên màn hình xe thật.
+
+## Giả lập xe luôn đỗ
+
+Báo trạng thái không hạn chế/đang đỗ cho điện thoại, gỡ các hạn chế khi lái của Android Auto, nên các ứng dụng như YouTube gốc vẫn phát khi xe đang chạy. ⚠️ **Không dùng khi đang lái** — nó tắt một tính năng an toàn. Áp dụng ngay và lựa chọn được **ghi nhớ cho các lần sau**.
+
+![YouTube gốc đang phát trên màn hình xe khi xe di chuyển, với "Giả lập xe luôn đỗ" đang bật](screenshots/youtube-always-parked.webp)
+
+## Relay nguyên bản
+
+**Relay nguyên bản** trong thẻ **Kết nối** là chế độ so sánh, chuyển nguyên byte luồng Android Auto giữa điện thoại và màn hình. Khi bật, **tất cả các cài đặt nâng cao sẽ không được áp dụng** — không mã hóa lại video, không EQ/tăng độ to âm thanh, và không overlay (bong bóng tốc độ). Chế độ này không được lưu và áp dụng ở phiên kế tiếp.
 
 ## Hạn chế hiện tại
 
-- **Kết nối lại USB có thể chập chờn**, nhất là sau Dừng/Bật, rút/cắm cáp hoặc khi bắt tay ban đầu kéo dài. Một số headunit có thể khởi động lại USB trong lúc hai điện thoại vẫn đang kết nối.
-- **Khả năng phục hồi USB còn hạn chế:** ứng dụng có thể thử mở lại phiên giao thức, nhưng không thể buộc headunit nhận một kết nối USB vật lý mới. Có thể cần rút/cắm cáp thủ công.
-- **Hotspot do Android quản lý.** Không đảm bảo SSID cố định hoặc một băng tần Wi-Fi cụ thể. Một số ROM hạn chế đọc thông tin mạng hotspot, có thể khiến kết nối thất bại.
-- **Ngắt kết nối đột ngột có thể khiến âm thanh bị kẹt hoặc phát tiếng è trên một số headunit.** Xử lý shutdown đã cải thiện các trường hợp quan sát được, nhưng chưa được xác nhận trên mọi headunit hoặc tình huống force stop Android Auto.
-- Chỉ hỗ trợ một phiên chiếu đang hoạt động; chưa hỗ trợ chuyển đổi liền mạch giữa nhiều điện thoại.
-- Hạn chế chạy nền, nguồn điện, nhiệt độ và điều kiện sóng có thể ảnh hưởng độ ổn định. Phiên sử dụng dài và khả năng tương thích rộng vẫn cần được kiểm thử.
+- **Kết nối lại USB có thể chập chờn**, nhất là sau khi Dừng/Bật, rút cắm lại, hoặc bắt tay (handshake) đầu phiên chậm. Một số màn hình khởi động lại USB trong lúc hai máy còn đang kết nối.
+- **Khả năng phục hồi USB hạn chế** — ứng dụng có thể thử lại phiên giao thức nhưng không thể ép màn hình nhận một kết nối vật lý mới. Có thể cần cắm lại cáp thủ công.
+- **Cài đặt hotspot do hệ thống quản lý** — không đảm bảo SSID cố định hay băng tần Wi-Fi cụ thể, và một số ROM chặn truy cập thông tin mạng hotspot, có thể làm hỏng kết nối.
+- **Ngắt kết nối đột ngột có thể khiến âm thanh bị kẹt hoặc rè** trên một số màn hình. Việc xử lý tắt đã cải thiện điều này nhưng chưa kiểm chứng trên mọi màn hình hay tình huống buộc dừng (force-stop).
+- **Chỉ một phiên chiếu hoạt động** — không hỗ trợ chuyển mượt giữa nhiều điện thoại.
+- Hạn chế chạy nền, nguồn điện, nhiệt độ và điều kiện sóng đều ảnh hưởng độ ổn định. Phiên dài và tương thích thiết bị rộng vẫn cần kiểm thử thêm.
 
-## Xử lý sự cố
+## Khắc phục sự cố
 
-| Hiện tượng | Cách thử |
+| Triệu chứng | Thử cách sau |
 | --- | --- |
-| Headunit không nhận dongle | Kiểm tra Android Auto có dây hoạt động trên đúng cổng USB, thử cáp dữ liệu khác và cấp quyền USB accessory. |
-| Bluetooth đã ghép đôi nhưng không lên hình | Kiểm tra Android Auto trên điện thoại chính, giữ Bluetooth/Wi-Fi bật và cấp đủ quyền cho dongle. Nếu vẫn lỗi, vào cài đặt Bluetooth trên cả hai điện thoại, chọn Quên thiết bị/Hủy ghép đôi với máy còn lại, sau đó ghép đôi và kết nối lại hai máy trước khi thử lại. |
-| Hai điện thoại đã kết nối nhưng headunit vẫn không lên hình | Dừng dongle, rút/cắm lại USB rồi bật lại. Báo lỗi nếu tình trạng lặp lại. |
-| Headunit liên tục kết nối lại lúc khởi động | Ghi lại trình tự thao tác và trạng thái kết nối. Tương thích lúc khởi động/kết nối lại vẫn là hạn chế hiện tại. |
-| Âm thanh bị kẹt hoặc có tiếng è sau khi ngắt kết nối | Nhấn **Dừng dongle**. Nếu headunit vẫn bị kẹt, rút USB trước khi bắt đầu phiên mới. |
-| Không tự khởi động | Mở ứng dụng, kiểm tra tùy chọn tự chạy khi cắm USB, quyền và hạn chế chạy nền, sau đó kết nối lại USB. |
+| Màn hình không nhận dongle | Xác nhận Android Auto có dây hoạt động trên cổng USB đó, thử cáp dữ liệu khác, và chấp nhận quyền USB accessory. |
+| Đã ghép Bluetooth nhưng không chiếu được | Kiểm tra Android Auto trên điện thoại chính, giữ Bluetooth/Wi-Fi bật, và đảm bảo đã cấp đủ quyền cho dongle. Nếu vẫn lỗi, hủy ghép đôi hai máy trên **cả hai** thiết bị rồi ghép đôi và kết nối lại. |
+| Hai máy kết nối nhưng màn hình vẫn trống | Dừng dongle, cắm lại USB rồi bật lại. Báo cáo nếu lặp lại. |
+| Màn hình liên tục kết nối lại lúc khởi động | Ghi lại trình tự và trạng thái — tương thích khởi động/kết nối lại là hạn chế đã biết. |
+| Âm thanh kẹt hoặc rè sau khi ngắt | Nhấn **Dừng dongle**; nếu màn hình vẫn kẹt, rút USB trước khi bắt đầu phiên mới. |
+| Tự khởi động không chạy | Mở ứng dụng, kiểm tra cài đặt tự khởi động theo USB, quyền và hạn chế chạy nền, rồi cắm lại USB. |
+| ADB không ghép/kết nối được | Bật Wi-Fi và **Gỡ lỗi không dây**, mở lại bước ADB rồi nhấn **Ghép đôi**/**Kết nối lại**. Giữ hộp thoại "Pair device with pairing code" mở trong lúc nhập mã. |
+| Bong bóng tốc độ không hiện | Kiểm tra đã **Bật HUD**, đã ghim thiết bị và đúng persona (VietMap/GOFA); mở ứng dụng dẫn đường để board kết nối trước nếu cần. |
 
-Khi báo lỗi, cung cấp model và phiên bản Android của cả hai điện thoại, model headunit, phiên bản/loại bản dựng ứng dụng và các bước gây lỗi. Ghi rõ có force stop Android Auto hoặc rút USB hay không. Xóa thông tin cá nhân và thông tin đăng nhập Wi-Fi khỏi log trước khi chia sẻ.
+Khi báo lỗi, hãy kèm: **model và phiên bản Android của cả hai điện thoại**, **model màn hình ô tô**, **phiên bản/kiểu bản dựng ứng dụng**, và **các bước chính xác** gây ra lỗi. Ghi rõ Android Auto có bị buộc dừng hay USB có bị rút không. Hãy xóa thông tin cá nhân và thông tin Wi-Fi khỏi mọi log bạn chia sẻ.
+
+## Từ chối trách nhiệm
+
+Đây là một dự án độc lập, không chính thức. Ứng dụng **không liên quan đến, không được chứng thực hay tài trợ bởi Google, VietMap hoặc GOFA**, và không quảng cáo hay quảng bá cho họ. Android Auto là thương hiệu của Google LLC; VietMap và GOFA là tên của các chủ sở hữu tương ứng. Các tên này chỉ dùng để mô tả khả năng tương thích.
 
 ---
 
-Made by @thucngv in Hanoi
+Thực hiện bởi [@thucngv](https://github.com/thucngv) tại Hà Nội

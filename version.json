@@ -1,12 +1,12 @@
 {
-  "versionCode": 3,
-  "versionName": "1.0.2",
-  "releaseTag": "1.0.2",
-  "fileName": "aadongle_v1.0.2.apk",
+  "versionCode": 4,
+  "versionName": "1.0.3",
+  "releaseTag": "1.0.3",
+  "fileName": "aadongle_v1.0.3.apk",
   "mandatory": false,
   "releaseDate": "2026-12-19",
-  "sha256": "fa7682948be296f08a1db0eb384676d4079ec5868241108cd0346e4ce260f413",
+  "sha256": "8d7271b6378d4f6b7a9f2030bb20b56f29c96e05238c05f89754931d2da5e97e",
   "changelog": [
-    "Have a good day!!"
+    "Support android 8 above"
   ]
 }

@@ -2,9 +2,10 @@
   "versionCode": 2,
   "versionName": "1.0.1",
   "releaseTag": "1.0.1",
+  "fileName": "aadongle_v1.0.1.apk",
   "mandatory": false,
   "releaseDate": "2026-12-19",
-  "sha256": "",
+  "sha256": "81c381607c250dc5ea1176951238ad7e2b689bdbeee3e7fbc9f8dd6f696b932b",
   "changelog": [
     "Add more functions"
   ]

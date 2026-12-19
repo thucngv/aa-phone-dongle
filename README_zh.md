@@ -39,12 +39,12 @@ AA Phone Dongle **只装在闲置手机上**。它无法为本来不支持有线
 
 | 组件 | 要求 |
 | --- | --- |
-| **Dongle 手机** | Android 11 及以上，蓝牙，支持本地 Wi-Fi 热点，支持 USB 配件 |
+| **Dongle 手机** | Android 8.0 及以上（推荐 Android 11+），蓝牙，支持本地 Wi-Fi 热点，支持 USB 配件 |
 | **主力手机** | 支持无线 Android Auto，且已完成 Android Auto 设置 |
 | **汽车车机** | 有线 Android Auto 可正常工作，通过其 USB 数据口连接 |
 | **USB 数据线** | 支持**数据传输**的数据线（非仅充电线） |
 
-> Android 11 只是最低安装版本，并不代表兼容性保证。目前测试过：小米 *sapphire* 作 Dongle 手机、Pixel 8a 作主力手机。这不是广泛的兼容性认证。
+> 最低安装版本为 **Android 8.0**（API 26），但**推荐 Android 11+**：在 Android 8–10 上没有会话之间自动重置 USB 的功能（内嵌 ADB / 无线调试），需要手动重新插拔 USB。已测试：**Pixel 2（Android 11）** 作 Dongle 手机——最稳定——以及 **LG V20（Android 9）**，可用但**稳定性较差**，主力手机为 Pixel 8a。这不是广泛的兼容性认证。
 
 ## 首次设置
 

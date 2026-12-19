@@ -1,0 +1,11 @@
+{
+  "versionCode": 2,
+  "versionName": "1.0.1",
+  "releaseTag": "1.0.1",
+  "mandatory": false,
+  "releaseDate": "2026-12-19",
+  "sha256": "",
+  "changelog": [
+    "Add more functions"
+  ]
+}

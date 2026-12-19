@@ -39,12 +39,12 @@ Install AA Phone Dongle **only on the spare phone**. It cannot add Android Auto 
 
 | Component | Requirement |
 | --- | --- |
-| **Dongle phone** | Android 11+, Bluetooth, local Wi-Fi hotspot support, USB accessory support |
+| **Dongle phone** | Android 8.0+ (Android 11+ recommended), Bluetooth, local Wi-Fi hotspot support, USB accessory support |
 | **Main phone** | Wireless Android Auto support, with Android Auto already set up |
 | **Car head unit** | Working wired Android Auto, connected via its USB data port |
 | **USB cable** | A cable that supports **data transfer** (not charge-only) |
 
-> Android 11 is the minimum install version, not a compatibility guarantee. Testing so far: a Xiaomi *sapphire* dongle phone with a Pixel 8a main phone. This is not a broad compatibility certification.
+> The minimum install version is **Android 8.0** (API 26), but **Android 11+ is recommended**: on Android 8–10 the automatic USB reset between sessions (embedded ADB / wireless debugging) is unavailable, so you reconnect USB manually. Tested: a **Pixel 2 (Android 11)** dongle — the most stable — and an **LG V20 (Android 9)**, which works but is **less stable**, with a Pixel 8a main phone. This is not a broad compatibility certification.
 
 ## First-time setup
 

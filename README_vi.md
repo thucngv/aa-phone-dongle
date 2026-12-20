@@ -6,6 +6,12 @@ Biến một chiếc điện thoại Android cũ thành **dongle Android Auto kh
 
 > ⚠️ Ứng dụng đang trong giai đoạn thử nghiệm. Khả năng tương thích và tự động kết nối lại phụ thuộc nhiều vào cặp điện thoại và màn hình cụ thể của bạn.
 
+## Ảnh chụp màn hình
+
+[![Video hướng dẫn AA Phone Dongle](screenshots/aadongle_demo_vi_poster.webp)](screenshots/aadongle_demo_vi.mp4)
+
+*Video hướng dẫn — từ cấp quyền, ghép đôi Bluetooth đến khi chiếu lên màn hình xe. Bấm vào ảnh để xem.*
+
 ## Cách hoạt động
 
 ```text

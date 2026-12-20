@@ -6,6 +6,14 @@ Turn a spare Android phone into a **wireless Android Auto dongle** for any car h
 
 > ⚠️ This app is experimental. Compatibility and automatic reconnection depend heavily on your specific phones and head unit.
 
+## Screenshots
+
+<video src="screenshots/aadongle_demo_en.mp4" controls width="720">
+  ▶️ <a href="screenshots/aadongle_demo_en.mp4">Watch the setup walkthrough</a>
+</video>
+
+*Setup walkthrough — from granting permissions and Bluetooth pairing to projection on the car screen.*
+
 ## How it works
 
 ```text

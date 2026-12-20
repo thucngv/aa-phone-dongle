@@ -6,6 +6,12 @@
 
 > ⚠️ 本应用仍处于实验阶段。兼容性和自动重连在很大程度上取决于你的具体手机和车机。
 
+## 截图
+
+[![AA Phone Dongle 设置演示](screenshots/aadongle_demo_en_poster.webp)](screenshots/aadongle_demo_en.mp4)
+
+*设置演示 —— 从授予权限、蓝牙配对到投屏到车机。点击图片播放（演示视频为英文版）。*
+
 ## 工作原理
 
 ```text

@@ -8,11 +8,9 @@ Turn a spare Android phone into a **wireless Android Auto dongle** for any car h
 
 ## Screenshots
 
-<video src="screenshots/aadongle_demo_en.mp4" controls width="720">
-  ▶️ <a href="screenshots/aadongle_demo_en.mp4">Watch the setup walkthrough</a>
-</video>
+[![AA Phone Dongle setup walkthrough](screenshots/aadongle_demo_en_poster.webp)](screenshots/aadongle_demo_en.mp4)
 
-*Setup walkthrough — from granting permissions and Bluetooth pairing to projection on the car screen.*
+*Setup walkthrough — from granting permissions and Bluetooth pairing to projection on the car screen. Click the image to play.*
 
 ## How it works
 

@@ -152,6 +152,8 @@ Dongle tích hợp HUD của **GOFA** và **VietMap**: vẽ bong bóng tốc đ�
 
 ![Bong bóng tốc độ hiển thị đè lên video chiếu, hiện giới hạn tốc độ và tốc độ hiện tại](screenshots/speed-bubble.webp)
 
+Ngoài HUD của Vietmap và GOFA, bạn cũng có thể dùng **HUD của Waze Mod** trên điện thoại chính làm nguồn dữ liệu cho bong bóng tốc độ — xem [Hướng dẫn kết nối WazeMod HUD](wazemod-hud_vi.md).
+
 ## Chạy app đang phát triển
 
 Hiển thị **mọi app viết cho Android Auto, kể cả app đang phát triển** — không cần đưa lên Google Play hay Internal Testing trước. Tiện để thử app Android Auto của chính bạn trên màn hình xe thật.

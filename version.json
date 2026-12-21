@@ -1,12 +1,12 @@
 {
-  "versionCode": 5,
-  "versionName": "1.0.4",
-  "releaseTag": "1.0.4",
-  "fileName": "aadongle_v1.0.4.apk",
+  "versionCode": 6,
+  "versionName": "1.0.5",
+  "releaseTag": "1.0.5",
+  "fileName": "aadongle_v1.0.5.apk",
   "mandatory": false,
-  "releaseDate": "2026-12-20",
-  "sha256": "727c2da10ae068dd5beb1562f116a6c350031d24fd11a23a5ae2e73a8227c0d3",
+  "releaseDate": "2026-12-22",
+  "sha256": "ec42afee846723ed92e17b994a589e52ae12447e5eef98b13f324d4c48bf94d9",
   "changelog": [
-    "Fix some bugs!"
+    "Hỗ trợ bong bóng tốc độ WazeMod"
   ]
 }

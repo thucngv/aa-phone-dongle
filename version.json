@@ -7,6 +7,7 @@
   "releaseDate": "2026-12-24",
   "sha256": "27d7b65e8004ec9f4e1e4891d660d3c368c03804a46b1f5b82f7a41587718eec",
   "changelog": [
-    "Fix some bugs!"
+    "Fix bug!",
+    "Cài đặt AADongle Audio để báo vượt quá tốc độ"
   ]
 }

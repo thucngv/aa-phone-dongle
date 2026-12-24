@@ -36,7 +36,7 @@ Chỉ cài AA Phone Dongle **trên điện thoại cũ**. Ứng dụng không th
 - Một chạm **Dừng dongle** / **Bật dongle**.
 - **Tinh chỉnh hình ảnh** (fps, chu kỳ keyframe, độ phân giải tối đa) kèm đồng hồ đo độ trễ codec trực tiếp.
 - **Tinh chỉnh âm thanh** cho nhạc — EQ bass/treble và nén tăng độ to, không tốn thêm băng thông.
-- **Overlay bong bóng tốc độ** lấy dữ liệu từ HUD (VietMap hoặc GOFA), kèm cảnh báo bíp khi vượt tốc độ.
+- **Overlay bong bóng tốc độ** lấy dữ liệu từ HUD (VietMap hoặc GOFA), kèm cảnh báo khi vượt tốc độ (bíp, hoặc đọc bằng giọng nói qua app đồng hành **AADongle Audio**).
 - **Chạy mọi app Android Auto đang phát triển** — hiển thị mọi app viết cho Android Auto, kể cả app đang phát triển, mà không cần đưa lên Google Play hay Internal Testing.
 - **Giả lập xe luôn đỗ** để dùng app khi xe đang chạy (tắt một tính năng an toàn).
 - Giao diện tiếng Anh, tiếng Việt và tiếng Trung giản thể, hiển thị phiên bản ứng dụng ở tiêu đề.
@@ -148,9 +148,11 @@ Mở mục **Cài đặt âm thanh**. Phần này chỉ ảnh hưởng **nhạc/
 
 ## Overlay bong bóng tốc độ (HUD)
 
-Dongle tích hợp HUD của **GOFA** và **VietMap**: vẽ bong bóng tốc độ lên màn hình chiếu, hiển thị tốc độ hiện tại, giới hạn tốc độ và cảnh báo camera, kèm tùy chọn bíp khi vượt giới hạn. Thiết lập trong mục **"Cài đặt overlay"**.
+Dongle tích hợp HUD của **GOFA** và **VietMap**: vẽ bong bóng tốc độ lên màn hình chiếu, hiển thị tốc độ hiện tại, giới hạn tốc độ và cảnh báo camera, kèm **cảnh báo khi vượt quá giới hạn tốc độ**. Thiết lập trong mục **"Cài đặt overlay"**.
 
 ![Bong bóng tốc độ hiển thị đè lên video chiếu, hiện giới hạn tốc độ và tốc độ hiện tại](screenshots/speed-bubble.webp)
+
+> **Cảnh báo vượt tốc bằng giọng nói:** để nghe thông báo bằng **giọng nói** (không chỉ tiếng bíp), hãy cài thêm ứng dụng đồng hành **AADongle Audio** trên **điện thoại chính**, **mở nó lên và để chạy nền**. Khi bạn vượt quá giới hạn tốc độ, app sẽ đọc lời cảnh báo (âm thanh đi qua điện thoại chính nên phát ra loa xe cùng luồng Android Auto). Nếu không cài / không mở app này, sẽ không có cảnh báo bằng giọng nói.
 
 Ngoài HUD của Vietmap và GOFA, bạn cũng có thể dùng **HUD của Waze Mod** trên điện thoại chính làm nguồn dữ liệu cho bong bóng tốc độ — xem [Hướng dẫn kết nối WazeMod HUD](wazemod-hud_vi.md).
 

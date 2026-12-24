@@ -1,14 +1,12 @@
 {
-  "versionCode": 7,
-  "versionName": "1.0.6",
-  "releaseTag": "1.0.6",
-  "fileName": "aadongle_v1.0.6.apk",
-  "mandatory": false,
-  "releaseDate": "2026-12-23",
-  "sha256": "d042b0cd2ad8f53fede8f2170b059048b0bc5456e59bfe6820cdaa552a963743",
+  "versionCode": 8,
+  "versionName": "1.0.7",
+  "releaseTag": "1.0.7",
+  "fileName": "aadongle_v1.0.7.apk",
+  "mandatory": true,
+  "releaseDate": "2026-12-24",
+  "sha256": "27d7b65e8004ec9f4e1e4891d660d3c368c03804a46b1f5b82f7a41587718eec",
   "changelog": [
-    "Hỗ trợ chỉnh DPI trong cài đặt Hình ảnh",
-    "Support for adjusting DPI in the Graphics settings",
-    "支持在图像设置中调整DPI。"
+    "Fix some bugs!"
   ]
 }
